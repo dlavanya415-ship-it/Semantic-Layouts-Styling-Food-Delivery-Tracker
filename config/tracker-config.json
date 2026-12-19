@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "1.0.0",
+  "appName": "Dispatchline",
+  "regionLabel": "Metro North & Harbor Dispatch",
+  "dataset": {
+    "defaultSeed": 170250,
+    "defaultRecordCount": 25000,
+    "minRecordCount": 1,
+    "maxRecordCount": 100000,
+    "timeWindowHours": 72,
+    "slaOnTimeMinutes": 38,
+    "currencySymbol": "$",
+    "distanceUnit": "km"
+  },
+  "pagination": {
+    "defaultPageSize": 50,
+    "allowedPageSizes": [25, 50, 100, 250],
+    "maxVisibleRowsSafety": 500
+  },
+  "virtualization": {
+    "defaultViewMode": "virtualized",
+    "rowHeightPx": 56,
+    "minRowHeightPx": 40,
+    "maxRowHeightPx": 96,
+    "viewportHeightPx": 504,
+    "overscanRows": 8,
+    "maxOverscanRows": 50
+  },
+  "telemetry": {
+    "maxVisibleZones": 8,
+    "maxVisibleRiders": 12,
+    "highLoadActiveThreshold": 12,
+    "lateRiskPercentThreshold": 14
+  },
+  "worker": {
+    "enabled": true,
+    "requestTimeoutMs": 4000,
+    "maxConsecutiveFailures": 2,
+    "maxPayloadRecords": 100000
+  },
+  "offline": {
+    "enableServiceWorker": true,
+    "cacheName": "dispatchline-shell-v1",
+    "configCacheControl": "public, max-age=60, stale-while-revalidate=300",
+    "assetCacheControl": "public, max-age=31536000, immutable",
+    "htmlCacheControl": "no-cache",
+    "swCacheControl": "no-cache, no-store, must-revalidate"
+  },
+  "validation": {
+    "maxSearchLength": 120,
+    "maxCustomerNameLength": 80,
+    "maxRestaurantNameLength": 80,
+    "maxCourierNameLength": 64,
+    "maxItemsSummaryLength": 140,
+    "minOrderAmount": 1.0,
+    "maxOrderAmount": 2500.0,
+    "minEtaMinutes": 5,
+    "maxEtaMinutes": 240,
+    "minDistanceKm": 0.1,
+    "maxDistanceKm": 50.0,
+    "maxExportRows": 25000
+  },
+  "statuses": [
+    {
+      "key": "delivered",
+      "label": "Delivered",
+      "weight": 54,
+      "color": "#15803d"
+    },
+    {
+      "key": "in_transit",
+      "label": "In Transit",
+      "weight": 19,
+      "color": "#1d4ed8"
+    },
+    {
+      "key": "preparing",
+      "label": "Preparing",
+      "weight": 13,
+      "color": "#b45309"
+    },
+    {
+      "key": "delayed",
+      "label": "Delayed",
+      "weight": 9,
+      "color": "#b91c1c"
+    },
+    {
+      "key": "cancelled",
+      "label": "Cancelled",
+      "weight": 5,
+      "color": "#4b5563"
+    }
+  ],
+  "zones": [
+    "Downtown Core",
+    "Harbor District",
+    "Midtown East",
+    "Riverside West",
+    "Northgate",
+    "University Park",
+    "Old Market",
+    "Airport Corridor"
+  ],
+  "restaurants": [
+    "Kuroda Ramen House",
+    "Bistro Marais",
+    "Saffron & Salt Kitchen",
+    "Copper Kettle Grill",
+    "Verdant Bowl Co.",
+    "Loom & Hearth Bakery",
+    "Osteria Corso",
+    "Harborline Poke",
+    "Cedar Street Tacos",
+    "Noodle Guild 9",
+    "Juniper Woodfire Pizza",
+    "Alder Grain Deli",
+    "Bramwell Smokehouse",
+    "Sora Sushi Counter",
+    "Mercato Pasta Bar",
+    "Lotus Steam Dumplings"
+  ],
+  "menuItems": [
+    "Tonkotsu Ramen & Soft Egg",
+    "Charred Chicken Grain Bowl",
+    "Margherita Sourdough Pie",
+    "Spicy Tuna Crispy Rice",
+    "Crispy Cauliflower Tacos (3)",
+    "Roast Lamb Flatbread",
+    "Miso Glazed Salmon Box",
+    "Braised Short Rib Rigatoni",
+    "Herbed Falafel Wrap",
+    "Smoked Brisket Sandwich",
+    "Pork & Chive Dumplings (8)",
+    "Garden Pesto Harvest Salad",
+    "Grilled Sea Bass & Greens",
+    "Sesame Tofu Noodle Bowl",
+    "Double Smash Burger & Fries",
+    "Roasted Mushroom Risotto"
+  ],
+  "couriers": [
+    "Elena Novak",
+    "Marcus Reid",
+    "Priya Nair",
+    "Daniel Okafor",
+    "Hannah Lind",
+    "Tomás Vega",
+    "Kenji Sato",
+    "Rachel Kim",
+    "Omar Haddad",
+    "Claire Benoit",
+    "Mateo Cruz",
+    "Grace Patel",
+    "Noah Gallagher",
+    "Mei-Ling Zhou",
+    "David Kowalski",
+    "Amara Mensah",
+    "Lucas Ferreira",
+    "Chloe Park"
+  ],
+  "customerFirstNames": [
+    "Liam",
+    "Maya",
+    "Oliver",
+    "Zoe",
+    "Ethan",
+    "Nadia",
+    "Henry",
+    "Aisha",
+    "Leo",
+    "Sofia",
+    "Jack",
+    "Leila",
+    "Owen",
+    "Iris",
+    "Sam",
+    "Tessa",
+    "Caleb",
+    "Rina",
+    "Felix",
+    "Nora"
+  ],
+  "customerLastNames": [
+    "Bennett",
+    "Sharma",
+    "Morales",
+    "Chen",
+    "Walsh",
+    "Alvarez",
+    "Foster",
+    "Kapoor",
+    "Diaz",
+    "Brooks",
+    "Ibrahim",
+    "Nakamura",
+    "Hayes",
+    "Silva",
+    "Reyes",
+    "Collins",
+    "Tan",
+    "Murphy",
+    "Solis",
+    "Grant"
+  ],
+  "security": {
+    "allowUnsafeHtmlSinks": false,
+    "sanitizeCsvFormulas": true,
+    "cspMode": "strict-self"
+  },
+  "benchmarks": {
+    "warmupRuns": 1,
+    "measuredRuns": 5
+  }
+}
